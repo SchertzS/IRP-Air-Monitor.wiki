@@ -1,6 +1,6 @@
 Welcome to the IRP-Air-Monitor wiki!
 
-# How the script `pm25_cron_job.py` works
+# How `pm25_cron_job.py` works
 
 # Initial Configuration
 
