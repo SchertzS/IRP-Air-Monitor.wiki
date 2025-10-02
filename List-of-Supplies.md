@@ -14,6 +14,7 @@
 
 ## Optional
 - RTC module                      (for offline)
+- RTC module batteries            (for rtc power)
 - system power button             (for system shutdown)
 - Momentary Power Button          (for pi shutdown)
 - Raspberry Pi & Sensor Housing   (for pi and sensors)
