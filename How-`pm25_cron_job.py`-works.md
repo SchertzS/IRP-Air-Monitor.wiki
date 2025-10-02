@@ -47,7 +47,7 @@ So to summarize:
 
 `pm25_buffer.json` → created automatically the first time you save a reading to buffer.
 `air_quality_log.csv` → created automatically the first time the threshold is reached.
-`LED_PATH` → already exists in the OS, not created by your code.
+`LED_PATH` → already exists in the OS, not created by the script.
 
 
 ---
