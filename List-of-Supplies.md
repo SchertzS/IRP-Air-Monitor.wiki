@@ -10,7 +10,7 @@
 - Solar controller
 - Compatible Battery
 - 12V to 5V stepdown convertor
-- jumper cables
+- Jumper cables
 
 ---
 
