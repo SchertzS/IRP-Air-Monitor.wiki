@@ -12,7 +12,7 @@
 - 12V to 5V stepdown convertor
 - jumper cables
 
-## Optional
+# Optional Supplies (but highly recommended..)
 - RTC module                      (for offline)
 - RTC module batteries            (for rtc power)
 - system power button             (for system shutdown)
