@@ -1,0 +1,20 @@
+# Core Supplies
+
+## Raspberry Pi & Sensors
+- Raspberry Pi Zero 2w
+- DHT11 Temperature & Humidity Sensor (or desired sensor)
+- PMS5003t PM2.5 Sensor
+
+## System Components
+- Solar panel
+- Solar controller
+- Compatible Battery
+- 12V to 5V stepdown convertor
+- jumper cables
+
+## optional
+- RTC module                      (for offline)
+- system power button             (for system shutdown)
+- Momentary Power Button          (for pi shutdown)
+- Raspberry Pi & Sensor Housing   (for pi and sensors)
+- System Housing                  (for battery, stepdown converter, power button, or other peripherals as needed)
