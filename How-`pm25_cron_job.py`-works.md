@@ -1,5 +1,15 @@
 Welcome to the IRP-Air-Monitor wiki!
 
+# Execution flow
+First the sensor(s) connections are initialized. Moving into MAIN the sensors wake up with `wake_sensor()`. A 5 second delay will occur, along with subsequent delays that are in place to reduce timing/power/noise, or reading too fast errors. Once 'warmed up' the sensors are attempting to read data: `read_sensor()`. Sensor(s) are 'put to sleep' after data has been read . 'Put to sleep' is more like a psuedo-sleep because the system is not going into true deep sleep like a microcontroller. The pins connecting the sensor(s) to the Raspberry Pi are shutoff. The read data is then logged and appended to the buffer. This process will repeat until the set buffer threshold is met before saving the data (`write_to_csv()`) to a persistant .csv (eventually to a database).
+```
+
+                                                                                                      if buffer !full
+serial connect ---> wake_sensor() ---> read_sensor() ---> sleep_sensor() ---> load_buffer() ------------------------------->------->  save_buffer() 
+                                                                                               |                          |
+                                                                                if buffer full |                          |  
+                                                                                               -------> write_to_csv()----^ 
+```
 
 
 # Initial Configuration
