@@ -12,7 +12,7 @@
 - 12V to 5V stepdown convertor
 - jumper cables
 
-## optional
+## Optional
 - RTC module                      (for offline)
 - system power button             (for system shutdown)
 - Momentary Power Button          (for pi shutdown)
