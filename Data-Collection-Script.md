@@ -1,4 +1,4 @@
-Welcome to the IRP-Air-Monitor wiki!
+# Script: pm25_cron_job.py
 
 # Execution flow
 
