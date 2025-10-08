@@ -1,4 +1,4 @@
-# Script: pm25_cron_job.py
+# Script: main.py
 
 # Execution flow
 
