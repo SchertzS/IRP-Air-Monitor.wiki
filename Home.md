@@ -75,8 +75,7 @@ mqtt_connect() ---> mqtt_publish_discovery ---> mqtt_publish_reading
      
 ```
 
-# Project Structure
-
+# Project Directory Structure
 ```
 Project/
 │
